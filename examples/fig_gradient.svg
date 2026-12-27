@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" rx="16" fill="#FBFBFD" stroke="#D8DEE6" stroke-width="1.5"/>
+  <g stroke="#CBD5E1" stroke-width="1" fill="none">
+    <ellipse cx="220" cy="145" rx="150" ry="95"/>
+    <ellipse cx="220" cy="145" rx="108" ry="68"/>
+    <ellipse cx="220" cy="145" rx="66" ry="42"/>
+    <ellipse cx="220" cy="145" rx="28" ry="18"/>
+  </g>
+  <line x1="40" y1="145" x2="400" y2="145" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="220" y1="24" x2="220" y2="262" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="252" y1="54" x2="368" y2="128" stroke="#2F5D8C" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <line x1="310" y1="91" x2="348" y2="42" stroke="#2F5D8C" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="352,36 339,43 349,51" fill="#2F5D8C"/>
+  <circle cx="310" cy="91" r="4.5" fill="#2F5D8C"/>
+  <circle cx="220" cy="145" r="3.5" fill="#1E7E34"/>
+  <g font-family="-apple-system,PingFang SC,sans-serif" fill="#1D1D1F" font-size="13">
+    <text x="358" y="45" fill="#2F5D8C" font-weight="600">∇f(x₀, y₀) 最速上升方向</text>
+    <text x="372" y="132" fill="#59595E" font-size="12">等高线切线方向</text>
+    <text x="230" y="162" fill="#1E7E34" font-size="12">极小值点 x*</text>
+    <text x="425" y="112" font-weight="600" font-size="14">正交性几何直觉</text>
+    <text x="425" y="138" fill="#59595E" font-size="12">1. 梯度垂直于等高线 f(x,y)=c</text>
+    <text x="425" y="162" fill="#59595E" font-size="12">2. 方向导数最大值为 ‖∇f‖</text>
+    <text x="425" y="186" fill="#59595E" font-size="12">3. 负梯度 -∇f 指向局部下降最快方向</text>
+  </g>
+</svg>

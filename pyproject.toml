@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coursepack"
+version = "1.0.0"
+description = "Markdown/PDF to zero-external-link single-file interactive lecture compiler with academic QC, active-recall cloze deletion, and A4 print optimization."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["markdown", "latex", "katex", "courseware", "single-file-html", "cloze", "education"]
+
+[project.optional-dependencies]
+images = ["Pillow>=10.0"]
+pdf = ["pymupdf>=1.23"]
+
+[project.scripts]
+coursepack = "coursepack.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
